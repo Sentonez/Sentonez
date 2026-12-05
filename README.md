@@ -23,7 +23,7 @@ Company: [Digixer Technologies Ltd.](https://digixertech.com)
 
 ## Selected work
 
-- **[PCA & Orthonormal Matrices](LINK-TO-NOTEBOOK)**: [one line on what it covers and the method you used]
+- **[PCA & Orthonormal Matrices](LINK-TO-NOTEBOOK)**: 
 - [Add a second project: one line on the problem and the result]
 
 ## Skills
